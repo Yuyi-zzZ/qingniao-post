@@ -430,3 +430,6 @@ body .sidebar-navigation a::after{box-shadow:none;background:#1b4793}
  .atlas-head .brand-services{font-size:10px}
  .atlas-head .stations{font-size:11px;gap:1vw}
 }
+
+/* Enable discovery only once the service catalogue has loaded. */
+.constellation:empty + #seek {display:none}
