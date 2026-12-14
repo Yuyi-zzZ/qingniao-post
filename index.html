@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="青鸟邮局：占卜、命理、梦向、魔法与美工。"><meta name="robots" content="noindex,nofollow" id="robots"><meta name="theme-color" content="#ECEAE4"><title>青鸟邮局</title>
+<link rel="preload" href="./assets/fonts/gongpu-song.woff" as="font" type="font/woff" crossorigin><link rel="icon" href="./favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="./simple.css?v=paper-serif-1"><script src="./app.js?v=paper-1" defer></script><script src="./visuals.js?v=paper-1" defer></script><script src="./entrance.js?v=paper-1" defer></script>
+</head>
+<body data-view="home">
+<a class="skip-link" href="#main">跳到正文</a>
+<div id="site-content">
+<header class="mobile-header"><a class="mobile-brand" href="#home"><span class="logo-slot"><img src="./assets/rune-logo.svg" alt="青鸟邮局首页" width="52" height="52"></span><span class="mobile-brand-name">青鸟邮局</span></a><label class="mobile-view-control" for="section-select"><span class="sr-only">查看栏目</span><select id="section-select" disabled><option value="home">首页</option></select></label></header>
+<aside class="site-sidebar" aria-label="网站导航">
+<!-- Logo slot: replace rune-logo.svg with the final handwritten logo. -->
+<a class="sidebar-brand" href="#home"><span class="logo-slot"><img src="./assets/rune-logo.svg" alt="" width="72" height="72"></span><span id="brand-name">青鸟邮局</span></a>
+<nav class="sidebar-navigation" aria-label="主要栏目"><a href="#home"><span class="nav-number">00</span>首页</a><p class="sidebar-label">业务目录</p><div id="business-navigation"></div><p class="sidebar-label">了解与联系</p><a href="#policies">预约规则</a><a href="#about">关于我</a><a href="#notes">碎碎念</a></nav>
+</aside>
+<div class="workspace"><header class="workspace-header"><a href="#about:contact">联系方式</a></header><p id="load-error" role="alert" hidden></p>
+<main id="main" tabindex="-1">
+<section id="home" class="home-page"><header class="atlas-head"><h1><a href="#home"><img src="./assets/rune-logo.svg" alt="" width="52" height="52"><span class="brand-title"><span id="site-name">青鸟邮局</span><span class="brand-services">占卜 · 命理 · 梦向 · 魔法 · 视觉委托</span></span></a></h1>
+<nav class="stations" aria-label="站务"><a href="#about:contact">联系方式</a></nav></header>
+<div class="atlas">
+<canvas id="sky" aria-hidden="true"></canvas>
+<nav class="constellation" aria-label="业务目录"></nav>
+<button id="seek" aria-haspopup="dialog" aria-controls="finder">你想寻找什么？</button>
+<dialog id="finder" aria-labelledby="finder-title">
+<button class="finder-close" aria-label="关闭">×</button>
+<h2 id="finder-title" tabindex="-1"></h2>
+<div class="finder-options"></div>
+<div class="finder-actions"></div>
+</dialog>
+<div class="atlas-tools">
+<button id="pause" aria-label="暂停动画">Ⅱ</button><button id="full" aria-label="全屏">⛶</button></div>
+</div>
+</section>
+<section id="services" class="section" hidden><div id="service-list"></div></section>
+<section id="policies" class="section" hidden><header class="section-heading"><h1><span class="section-number mono">06</span>预约规则</h1></header><div id="policy-list" class="contract-list"></div></section>
+<section id="about" class="section" hidden><header class="section-heading"><h1><span class="section-number mono">07</span>关于我</h1></header><div id="about-list" class="contract-list"></div><section id="contact" class="about-contact" aria-labelledby="contact-heading"><h2 id="contact-heading">联系方式</h2><div id="contact-list"></div></section></section>
+<section id="notes" class="section" hidden><header class="section-heading"><h1><span class="section-number mono">08</span>碎碎念</h1></header><div id="notes-list"></div></section>
+</main><footer class="footer"><a href="#home">回到首页</a></footer></div></div>
+<section id="entrance" hidden aria-label="加载视觉" aria-busy="true"><canvas id="entrance-canvas" aria-hidden="true"></canvas><p class="sr-only">正在进入青鸟邮局，片刻后自动显示。</p></section><div id="toast" role="status" aria-live="polite" hidden></div>
+<noscript><p class="noscript">请启用 JavaScript 查看业务目录。</p></noscript>
+</body></html>
